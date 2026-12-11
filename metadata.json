@@ -1,0 +1,6 @@
+{
+  "name": "Developers Katta",
+  "description": "One Platform. Every Tool. Unlimited Possibilities. Unified developer ecosystem with sandboxed code compiler, ML lab, deep learning studio, web studio, API toolkit, database tools, DevOps utilities, Gemini AI toolkit, learning hub, and project workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
